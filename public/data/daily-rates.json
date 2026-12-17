@@ -2,8 +2,8 @@
   "amount": 1,
   "base": "GBP",
   "start_date": "2000-01-13",
-  "end_date": "2026-12-16",
-  "updated_at": "2026-12-16T23:29:23.111Z",
+  "end_date": "2026-12-17",
+  "updated_at": "2026-12-17T21:24:24.082Z",
   "source": "Frankfurter / ECB daily reference rates",
   "rates": {
     "2000-01-13": {
@@ -20681,6 +20681,9 @@
     },
     "2026-12-16": {
       "INR": 117.52
+    },
+    "2026-12-17": {
+      "INR": 117.9
     }
   }
 }
